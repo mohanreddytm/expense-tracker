@@ -1,0 +1,2 @@
+Expense Tracker (Python CLI Tool)
+Created a simple Python script to manage expenses with category-wise tracking. Practiced input handling, loops, conditionals, and dictionary usage to process and summarize user-entered financial data.
